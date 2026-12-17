@@ -1,0 +1,2 @@
+# bblb
+redirect to myhomepage
